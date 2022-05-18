@@ -1,4 +1,4 @@
-Table of contents
+## Table of contents
 <ul>
   <li><a href="https://github.com/Quit975/DuckyGame/wiki/Tutorials">Tutorials</a></li>
     <ul>
