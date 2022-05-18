@@ -1,4 +1,5 @@
 ## Table of contents
+<a href="https://github.com/Quit975/DuckyGame/wiki">Home</a>
 <ul>
   <li><a href="https://github.com/Quit975/DuckyGame/wiki/Tutorials">Tutorials</a></li>
     <ul>
