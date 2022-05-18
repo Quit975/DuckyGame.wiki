@@ -1,4 +1,4 @@
-### This page is in a "work in progress" stage
+### This page is in a "work in progress" stage. Remaining content will appear in following days. Thank you for patience.
 
 
 
