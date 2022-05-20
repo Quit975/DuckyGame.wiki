@@ -6,6 +6,7 @@ Go to **Actions** and select **Create Package** under **Workflows**
 
 Click **Run Workflow** and select the branch you want to create package from.
 Next, select the configurations you want to have available and press **Run workflow**
+
 ![2](https://user-images.githubusercontent.com/82574004/169582610-1596ef64-cf40-4dad-a36c-287d5fcf5100.png)
 
 
