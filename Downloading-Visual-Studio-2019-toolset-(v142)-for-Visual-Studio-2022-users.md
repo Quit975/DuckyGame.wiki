@@ -1,4 +1,3 @@
-### This page is in a "work in progress" stage. Remaining content will appear in following days. Thank you for patience.
 
 ## Installing
 * **Open Visual Studio Installer**
@@ -21,6 +20,12 @@
 ![Modify Button](https://media.discordapp.net/attachments/885112955077816351/977645538788900955/unknown.png)
                             
 ## **Testing**
+* **To check on which version you are currently on (or to change version) go to**
+
+    Project > Properties > Configuration Properties > General > Platform Toolset.
+![Properties](https://media.discordapp.net/attachments/885112955077816351/977653532519956520/unknown.png)
+* **And choose Visual Studio 2019 (v142)**
+![Toolset](https://media.discordapp.net/attachments/885112955077816351/977653749818474546/unknown.png?width=981&height=669)
 
 ---
 [Back to workflows](https://github.com/Quit975/DuckyGame/wiki/Workflow-tutorials)
