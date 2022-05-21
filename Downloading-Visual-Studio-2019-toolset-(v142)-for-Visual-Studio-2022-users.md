@@ -29,7 +29,7 @@ And choose **Visual Studio 2019 (v142)**
 
 ![Toolset](https://media.discordapp.net/attachments/885112955077816351/977653749818474546/unknown.png?width=981&height=669)
 
-  Congrats! You've made it. Now ~non progressive~ people with who didn't want to upgrade can work with us 😄
+  Congrats! You've made it. Now ~non progressive~ people, who didn't want to upgrade, can work with us 😄
 
 ---
 [Back to workflows](https://github.com/Quit975/DuckyGame/wiki/Workflow-tutorials)
