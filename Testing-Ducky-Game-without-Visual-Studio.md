@@ -1,4 +1,4 @@
-wip
+_hopefully an idiot-proof tutorial on how to download the game for testing_
 
 # On Github
 Go to **Actions** and select **Create Package** under **Workflows**
