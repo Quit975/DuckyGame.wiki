@@ -25,7 +25,7 @@ To check on which version you are currently on (or to change version) go to
     Project > Properties > Configuration Properties > General > Platform Toolset.
 ![Properties](https://media.discordapp.net/attachments/885112955077816351/977653532519956520/unknown.png)
 
-And choose **Visual Studio 2019 (v142)**
+And choose **Visual Studio 2019 (v142). Make sure you have "Wszystkie Konfiguracje" selected!**
 
 ![Toolset](https://media.discordapp.net/attachments/885112955077816351/977653749818474546/unknown.png?width=981&height=669)
 
